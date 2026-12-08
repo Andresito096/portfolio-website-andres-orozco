@@ -1,5 +1,5 @@
 <script setup>
-import profilePhoto from '../assets/profile.png'
+import profilePhoto from '../assets/profile.webp'
 </script>
 
 <template>
@@ -54,7 +54,12 @@ import profilePhoto from '../assets/profile.png'
 
         <div class="home-hero__visual">
           <div class="home-hero__portrait-frame">
-            <img :src="profilePhoto" alt="Professional portrait of Andres Orozco">
+            <img
+              :src="profilePhoto"
+              alt="Professional portrait of Andres Orozco"
+              fetchpriority="high"
+              decoding="async"
+            >
           </div>
           <div class="home-hero__visual-caption">
             <span class="home-hero__caption-dot" aria-hidden="true"></span>
